@@ -1,0 +1,1 @@
+This wiki accompanies the geniza repository; it is intended to document the process of re-ingesting the immense number of digital image files derived from fragments in the Cairo Geniza that the Princeton University Library has been charged with maintaining.

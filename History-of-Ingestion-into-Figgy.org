@@ -1,0 +1,7 @@
+* 2020
+** May
+- [[https://github.com/pulibrary/figgy/issues/3872][First Figgy Issue posted]].  Files had been copied to the Isilon (by Roel Munoz?) and comprised two directories:
+  1. pudl/geniza
+  2. pudl/geniza2
+
+  A preliminary analysis of these directories suggested they had been dumped from folders on one or more PC hard drives: the folder names suggested they were themselves agglomerations of downloads from some other source.  This raw data set was enormous: over 3 terabytes comprising 20,000 tif files and 38,000 dng (digital negative) files.  The full provenance of these files has never been established.
